@@ -1,0 +1,1 @@
+Information for new lab members
