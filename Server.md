@@ -6,6 +6,9 @@ General information:
     - NAME="Red Hat Enterprise Linux Server"
     - VERSION="7.4 (Maipo)" 
 * Hardware:
-    - tbd
+    - CPU(s): 16
+    - ram/cpu: 4
+    - total ram: 64
+
 * General file structure
 
