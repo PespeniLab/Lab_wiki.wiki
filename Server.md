@@ -7,4 +7,5 @@ General information:
     - VERSION="7.4 (Maipo)" 
 * Hardware:
     - tbd
+* General file structure
 
