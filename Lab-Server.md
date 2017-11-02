@@ -37,6 +37,29 @@ you can do this however you want. The important thing to have is:
 
 ## submitting jobs
 
+For testing things, you can just run stuff right in the terminal.
+
+However, for any analysis that is part of a project, you should write a bash script and execute it so you have a record of std error and std out. There are lots of options to do this. Generally we want to:
+1. submit a job so it runs in the background.
+2. keep the job running even if we log out of the server
+3. redirect the stdout and stderr to log files so we have a record of it 
+
+*  adding `&` to the end of any command pushes it to the background. This means you can do other things in your terminal. However, and stdout will still print to screen. ie, `command &`. This command will also end if you exit.
+* You can `disown` a job and it should keep running after you log out. 
+* you can also redirect the stdout and stderror.
+    - `command &>/dev/null &` will prevent any stdout from printing to screen
+    - even better, you can tell stderr `>2` and stdout `>1` where to go while running in the background.
+        - ie, `command 2> ~/urchin_af/log_out/error 1> ~/urchin_af/log_out/output &`
+
+I recommend one of the following:
+
+1. use `nohup` to keep a job running after you log out and redirect err and out
+    * `nohup bash command.sh 2> ~/urchin_af/log_out/error_$(date +"%F_%R").txt 1> ~/urchin_af/log_out/output_$(date +"%F_%R").txt &`
+2. use screen or tmux
+    * start a session.
+    * start your job: `bash command.sh 2> ~/urchin_af/log_out/error_$(date +"%F_%R").txt 1> ~/urchin_af/log_out/output_$(date +"%F_%R").txt &`
+    * detach your session
+3. in both of the previous, $(date +"%F_%R").txt adds the date and time to the log file output
 
 
 
