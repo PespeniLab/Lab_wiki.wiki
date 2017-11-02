@@ -59,7 +59,7 @@ I recommend one of the following:
     * start a session.
     * start your job: `bash command.sh 2> ~/urchin_af/log_out/error_$(date +"%F_%R").txt 1> ~/urchin_af/log_out/output_$(date +"%F_%R").txt &`
     * detach your session
-3. in both of the previous, $(date +"%F_%R").txt adds the date and time to the log file output
+3. in both of the previous, `$(date +"%F_%R")`.txt adds the date and time to the log file output
 
 
 
