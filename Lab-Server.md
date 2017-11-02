@@ -57,9 +57,10 @@ I recommend one of the following:
     * `nohup bash command.sh 2> ~/urchin_af/log_out/error_$(date +"%F_%R").txt 1> ~/urchin_af/log_out/output_$(date +"%F_%R").txt &`
 2. use screen or tmux
     * start a session.
-    * start your job: `bash command.sh 2> ~/urchin_af/log_out/error_$(date +"%F_%R").txt 1> ~/urchin_af/log_out/output_$(date +"%F_%R").txt &`
+    * start your job: `bash command.sh 2> ~/urchin_af/log_out/NAME_stderr_$(date +"%F_%R").txt 1> ~/urchin_af/log_out/NAME_stdout_$(date +"%F_%R").txt &`
     * detach your session
 3. in both of the previous, `$(date +"%F_%R")`.txt adds the date and time to the log file output
+    - I usually put some sort of descriptor of the job for `NAME` when submitting. You should record the command you used to submit these jobs
 
 
 
