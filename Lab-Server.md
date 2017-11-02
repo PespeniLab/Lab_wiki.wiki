@@ -62,6 +62,9 @@ I recommend one of the following:
 3. in both of the previous, `$(date +"%F_%R")`.txt adds the date and time to the log file output
     - I usually put some sort of descriptor of the job for `NAME` when submitting. You should record the command you used to submit these jobs
 
+Additional `nohup` details:
+- you can view running jobs with `jobs`. `jobs -l` gives list of job ids also.
+- to kill a job `kill jobnumber`
 
 
 
