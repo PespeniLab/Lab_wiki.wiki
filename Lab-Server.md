@@ -12,15 +12,15 @@ To access the server, you need to use ssh.
 
 * Each user has their own home directory. Access this using `~/`. This is where you go when you log on. 
     - This home directory should host all of your projects. A directory for each. 
-    - Generally, I'd recommend structuring your projects in some consistent way. I do something like the following:
+    - Generally, I'd recommend structuring your projects in some consistent way. I do something like the following:  
 
-  |-Project_name
-  |  |-scripts
-  |  |-figures
-  |  |-data
-  |  |-analysis
-  |  |-variants
-  |  |-log_out
+  |-Project_name  
+  |  |-scripts  
+  |  |-figures  
+  |  |-data  
+  |  |-analysis  
+  |  |-variants  
+  |  |-log_out  
 
 you can do this however you want. The important thing to have is:
 * scripts directory that contains all of you commands. And that you push to github
