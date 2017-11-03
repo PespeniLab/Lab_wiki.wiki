@@ -14,7 +14,7 @@ Host SHORTNAME
 	User UVMID
 ```
 
-    - then you can log on using `ssh SHORTNAME`. SHORTNAME can be whatever you want. I used `pesp`.
+- then you can log on using `ssh SHORTNAME`. SHORTNAME can be whatever you want. I used `pesp`.
 
 ### X-11 forwarding
 
