@@ -13,6 +13,7 @@ Host SHORTNAME
 	HostName pespenilab.uvm.edu
 	User UVMID
 ```
+
     - then you can log on using `ssh SHORTNAME`. SHORTNAME can be whatever you want. I used `pesp`.
 
 ### X-11 forwarding
