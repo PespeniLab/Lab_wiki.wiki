@@ -5,6 +5,24 @@ The lab server is a linux server hosted... somewhere on campus. It consists of 1
 To access the server, you need to use ssh. 
 * If you're on campus, this is quite easy. simply `ssh yourUVMusername@pespenilab.uvm.edu`. You'll be asked to provide your uvm password. 
 * If you're off campus, you need to use a VPN. More details about this will be posted at some point. 
+* also note that you can set up an alias so you don't have to type out the whole ssh address
+    - in `~/.ssh/config` add:
+
+```
+Host SHORTNAME
+	HostName pespenilab.uvm.edu
+	User UVMID
+```
+    - then you can log on using `ssh SHORTNAME`. SHORTNAME can be whatever you want. I used `pesp`.
+
+### X-11 forwarding
+
+To forward graphics back to you machine, X-11 forwarding has to be enabled.  
+If you're lucky, you can just:
+* `ssh -X pesp`. 
+* this will start X-11 and you can simply run R or whatever as you normally would. But you can now see graphics.
+
+If you're unlucky, you'll have to modify a few things. It has been a while since I've done this, but talk to Reid if you want help. If I remember, it is pretty easy. Also update this section if you figure it out. 
 
 ## File Structure
 
