@@ -16,15 +16,6 @@ Host SHORTNAME
 
 - then you can log on using `ssh SHORTNAME`. SHORTNAME can be whatever you want. I used `pesp`.
 
-### X-11 forwarding
-
-To forward graphics back to you machine, X-11 forwarding has to be enabled.  
-If you're lucky, you can just:
-* `ssh -X pesp`. 
-* this will start X-11 and you can simply run R or whatever as you normally would. But you can now see graphics.
-
-If you're unlucky, you'll have to modify a few things. It has been a while since I've done this, but talk to Reid if you want help. If I remember, it is pretty easy. Also update this section if you figure it out. 
-
 ## File Structure
 
 ### your home directory 
