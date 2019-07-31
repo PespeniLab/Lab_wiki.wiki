@@ -76,6 +76,17 @@ Additional `nohup` details:
 - you can view running jobs with `jobs`. `jobs -l` gives list of job ids also.
 - to kill a job `kill jobnumber`
 
+## Managing your environment
 
+As you might have noticed by now, we're in total control of this server. This is great in some ways, we can do whatever we want. In other ways, it is a huge pain. 
+
+Generally, you need to set up your own environment. What this means is that most programs, etc, you install. 
+- For easy programs that you can install manually, put them in your `~/bin`. Then you call them directly in your code. This is a good choice because you'll know exactly what version of a program you're using, which is important to keep track of. 
+- For harder things, especially python programs, I'd suggest using [mini conda](https://docs.conda.io/en/latest/miniconda.html). You need to choose to use python2 or python3. Probably 3 is a better choice as most things are transitioning to python3. From this, you can set up [environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), for example if you want a different environment for python2. 
+- Note that much of this can be done with alternative programs such as [pip](https://pypi.org/project/pip/) or [homebrew](https://brew.sh/). Don't mix homebrew with conda. 
+
+### if you run into problems
+
+I've recently run into some issues with conflicts in my conda environment following an upgrade of dot. I couldn't even call conda at all, which meant there was no real way to fix it. It was terrible. Ultimately, the best solution was to completely uninstall my conda environment by `rm -rf ~/miniconda3` then reinstall it. However, this lead to some issues with manually installed programs that were now in the wrong environment (for example, those installed via `python setup.py`). First, find the program you need to remove using `pip freeze`. Then, `pip uninstall package.name.you.have.found`. Solution from [here](https://stackoverflow.com/questions/1550226/python-setup-py-uninstall). Then reinstall the program that is causing the issues. 
 
 
