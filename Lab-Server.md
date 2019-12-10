@@ -89,4 +89,21 @@ Generally, you need to set up your own environment. What this means is that most
 
 I've recently run into some issues with conflicts in my conda environment following an upgrade of dot. I couldn't even call conda at all, which meant there was no real way to fix it. It was terrible. Ultimately, the best solution was to completely uninstall my conda environment by `rm -rf ~/miniconda3` then reinstall it. However, this lead to some issues with manually installed programs that were now in the wrong environment (for example, those installed via `python setup.py`). First, find the program you need to remove using `pip freeze`. Then, `pip uninstall package.name.you.have.found`. Solution from [here](https://stackoverflow.com/questions/1550226/python-setup-py-uninstall). Then reinstall the program that is causing the issues. 
 
+## uploading to NCBI with aspera
+
+aspera is located in `/data/programs`, but you'll need to do a local install. 
+
+```bash
+
+cd /data/programs
+
+bash ibm-aspera-cli-3.9.2.1426.c59787a-linux-64-release.sh
+
+# edit the following. after the install it will prompt you to enter the next line, specific for you
+export PATH=/users/r/b/rbrennan/.aspera/cli/bin:$PATH
+
+#then run with a modified version of the following:
+ascp -i /Users/reidbrennan/Documents/UVM/tonsa_genomics/aspera.openssh -QT -l100m -k1 -N '*fastq.gz' --overwrite diff -d ~/Documents/UVM/tonsa_genomics/rapid_genomics_data subasp@upload.ncbi.nlm.nih.gov:uploads/reid.brennan_gmail.com_KSuEVFLk/combined_submission/
+```
+
 
