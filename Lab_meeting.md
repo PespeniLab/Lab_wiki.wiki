@@ -6,8 +6,8 @@ Meetings are Tuesdays 9-10 am
     - Person: Reid 
     - Week 1 Evolving Seas: Introduction to evolutionary applications and conservation genomics: https://rcn-ecs.github.io/2021_readings/  
 - 2/4/21: 
-    - Person: 
-    - Websites? other professional development?
+    - Person: Reid
+    - Websites? why do we need them? what are good/bad examples?
 - 2/11/21:  
     - Person: 
     - Week 2 Evolving Seas: Genetic diversity and conservation: https://rcn-ecs.github.io/2021_readings/
@@ -24,8 +24,8 @@ Meetings are Tuesdays 9-10 am
     - Person: 
     - Week 4 Evolving Seas: Units to conserve in the era of genomics: https://rcn-ecs.github.io/2021_readings/
 - 3/18/21: 
-    - Person: Reid 
-    - Github things for the lab.
+    - Person:
+    - 
 - 3/25/21: 
     - Person: 
     - Week 5 Evolving Seas: Hybridization: https://rcn-ecs.github.io/2021_readings/
