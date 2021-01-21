@@ -1,6 +1,6 @@
 # Spring 2021
 
-Meetings are Thursdays 2:30-3:45
+Meetings are Tuesdays 9-10 am
 
 - 1/28/21: 
     - Person: Reid 
