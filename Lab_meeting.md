@@ -12,11 +12,11 @@ Meetings are Tuesdays 9-10 am
     - Person: 
     - Week 2 Evolving Seas: Genetic diversity and conservation: https://rcn-ecs.github.io/2021_readings/
 - 2/18/21: 
-    - Person: 
-    - 
-- 2/25/21: 
-    - Person: 
+    - Person: Csenge
     - Week 3 Evolving Seas: Evolution rescue and resiliency: https://rcn-ecs.github.io/2021_readings/
+- 2/25/21: 
+    - Person: Csenge
+    - Biolunch practice talk
 - 3/4/21: 
     - Person: Reid
     - Paper review
