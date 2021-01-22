@@ -8,6 +8,7 @@ Meetings are Tuesdays 9-10 am
 - 2/4/21: 
     - Person: Reid
     - Websites? why do we need them? what are good/bad examples?
+    - or git stuff?
 - 2/11/21:  
     - Person: 
     - Week 2 Evolving Seas: Genetic diversity and conservation: https://rcn-ecs.github.io/2021_readings/
