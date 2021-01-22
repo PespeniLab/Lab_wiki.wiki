@@ -40,10 +40,9 @@ you can do this however you want. The important thing to have is:
 
 * there is also a general directory at `/data/`
     - Yes, it is confusing why this is called data when there are many other things besides data in it. c'est la vie
-        - actually, Melissa, is this where you want all raw data stored?
-            - if so, perhaps we should consider moving scripts, programs, etc to a new directory?
-            - thinking a `scripts`, `bin`, `data`, directory each?
-    - within this, there are a number of directories. The most important is `/data/programs/`, which is where various installed programs are located. 
+    - within this, there are a number of directories. 
+    - `/data/programs/`, where various installed programs are located. 
+    - and in `/data` is where you should store all your raw data files.
 
 ## submitting jobs
 
