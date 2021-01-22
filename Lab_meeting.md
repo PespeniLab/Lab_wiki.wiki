@@ -1,51 +1,50 @@
 # Spring 2021
 
-Meetings are Tuesdays 9-10 am
+Meetings are Fridays 2-3
 
-- 1/28/21: 
+- 1/29/21: 
     - Person: Reid 
     - Week 1 Evolving Seas: Introduction to evolutionary applications and conservation genomics: https://rcn-ecs.github.io/2021_readings/  
-- 2/4/21: 
-    - Person: Reid
-    - Websites? why do we need them? what are good/bad examples?
-    - or git stuff?
-- 2/11/21:  
+- 2/5/21: 
+    - Person: Alison
+    - BioLunch practice talk/dissertation ideas
+- 2/12/21:  
     - Person: 
     - Week 2 Evolving Seas: Genetic diversity and conservation: https://rcn-ecs.github.io/2021_readings/
-- 2/18/21: 
+- 2/19/21: 
     - Person: Csenge
     - Week 3 Evolving Seas: Evolution rescue and resiliency: https://rcn-ecs.github.io/2021_readings/
-- 2/25/21: 
+- 2/26/21: 
     - Person: Csenge
     - Biolunch practice talk
-- 3/4/21: 
+- 3/5/21: 
     - Person: Reid
     - Paper review
-- 3/11/21: 
+- 3/12/21: 
     - Person: 
     - Week 4 Evolving Seas: Units to conserve in the era of genomics: https://rcn-ecs.github.io/2021_readings/
-- 3/18/21: 
+- 3/19/21: 
     - Person:
     - 
-- 3/25/21: 
+- 3/26/21: 
     - Person: 
     - Week 5 Evolving Seas: Hybridization: https://rcn-ecs.github.io/2021_readings/
-- 4/1/21: 
+- 4/2/21: 
     - Person: 
     - 
-- 4/8/21: 
+- 4/9/21: 
     - Person: 
     - Week 6 Evolving Seas: Oceanography and genetics: https://rcn-ecs.github.io/2021_readings/
-- 4/15/21: 
+- 4/16/21: 
     - Person: 
     - 
-- 4/22/21: 
+- 4/23/21: 
     - Person: 
     - Week 6 Evolving Seas: Synthesis: https://rcn-ecs.github.io/2021_readings/
-- 4/29/21: 
+- 4/30/21: 
     - Person: 
     - 
-- 5/6/21: 
+- 5/7/21: 
     - Person: 
     - 
 
