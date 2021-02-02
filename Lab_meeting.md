@@ -9,7 +9,7 @@ Meetings are Fridays 2-3
     - Person: Alison
     - BioLunch practice talk/dissertation ideas
 - 2/12/21:  
-    - Person: Lauren
+    - Person: 
     - Week 2 Evolving Seas: Genetic diversity and conservation: https://rcn-ecs.github.io/2021_readings/
 - 2/19/21: 
     - Person: Csenge
@@ -21,7 +21,7 @@ Meetings are Fridays 2-3
     - Person: Reid
     - Paper review
 - 3/12/21: 
-    - Person: 
+    - Person: Lauren
     - Week 4 Evolving Seas: Units to conserve in the era of genomics: https://rcn-ecs.github.io/2021_readings/
 - 3/19/21: 
     - Person:
