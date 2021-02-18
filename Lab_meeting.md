@@ -18,8 +18,8 @@ Meetings are Fridays 2-3
     - Person: Csenge
     - Biolunch practice talk
 - 3/5/21: 
-    - Person: Reid
-    - Paper review
+    - Person:
+    - 
 - 3/12/21: 
     - Person: Lauren
     - Week 4 Evolving Seas: Units to conserve in the era of genomics: https://rcn-ecs.github.io/2021_readings/
