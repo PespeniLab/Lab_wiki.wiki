@@ -24,7 +24,7 @@ Meetings are Fridays 2-3
     - Person: Lauren
     - Week 4 Evolving Seas: Units to conserve in the era of genomics: https://rcn-ecs.github.io/2021_readings/
 - 3/19/21: 
-    - Person:
+    - Person: Reid
     - 
 - 3/26/21: 
     - Person: 
