@@ -6,4 +6,4 @@ Wet lab protocols will be here
 
 [Copepod RNA Extractions](https://github.com/PespeniLab/Lab_wiki/blob/master/CopepodRNA_extracions.md)
 
-Algae Cell Counting
+Algal Cell Counting
